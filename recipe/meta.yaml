@@ -1,4 +1,4 @@
-{% set version = "3.3.1" %}
+{% set version = "3.3.2" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/tcpl_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/tcpl/tcpl_{{ version }}.tar.gz
-  sha256: f6a709e9ce7da8a37dd97a583badcc22a49545a2e3ebd12cc304db27e50b2caf
+  sha256: 3d703f881cc8d760a528a2fe9d3fa0f66b1f901506c29eaf297764a366e9778e
 
 build:
   number: 0
